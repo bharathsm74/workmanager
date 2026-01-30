@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "955306791277",
+    "project_id": "moneymanager-b4225",
+    "storage_bucket": "moneymanager-b4225.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:955306791277:android:e0b100edc580a6786b8a64",
+        "android_client_info": {
+          "package_name": "com.example.moneymanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwHjVjnPZ2O4DsqndHj0EpAqQWUxCRQ-I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
